@@ -1,0 +1,17 @@
+{
+  "seed": 260003,
+  "widths": [
+    32,
+    128,
+    512
+  ],
+  "epochs": 8,
+  "batch": 256,
+  "lr": 0.001,
+  "corruption": "salt and pepper, shared across RGB channels",
+  "probability": 0.15,
+  "probe_epochs": 12,
+  "probe_batch": 512,
+  "probe_lr": 0.001,
+  "selected_clean": "ae512"
+}

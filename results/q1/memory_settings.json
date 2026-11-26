@@ -1,0 +1,14 @@
+{
+  "seed": 260003,
+  "examples": 2000,
+  "wrong_labels": 800,
+  "epochs": 80,
+  "batch": 128,
+  "hidden": [
+    384,
+    192
+  ],
+  "parameters": 1255882,
+  "lr": 0.001,
+  "weight_decay": 0
+}

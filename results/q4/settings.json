@@ -1,0 +1,31 @@
+{
+  "seed": 260003,
+  "subset": 2000,
+  "representation": "Q1 CNN: spatial mean of 96 final feature maps",
+  "C": [
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "kernels": [
+    "linear",
+    "rbf",
+    "poly"
+  ],
+  "degree": 2,
+  "gamma": "scale",
+  "coef0": 1,
+  "clusters": [
+    10,
+    15,
+    20
+  ],
+  "cluster_method": "MiniBatchKMeans",
+  "n_init": 3,
+  "batch_size": 512,
+  "max_iter": 100,
+  "silhouette_sample": 1000,
+  "selection": "validation accuracy for SVM; validation silhouette for clustering"
+}

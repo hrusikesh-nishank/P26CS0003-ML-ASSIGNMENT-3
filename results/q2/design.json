@@ -1,0 +1,10 @@
+{
+  "permutation": "splits/pixel_order.npy",
+  "gray_weights": [
+    0.299,
+    0.587,
+    0.114
+  ],
+  "expectation": "Fixed permutation should affect the MLP less; a CNN advantage on gray images would argue against colour alone explaining its advantage.",
+  "reused": "Q1 clean MLP and CNN"
+}
